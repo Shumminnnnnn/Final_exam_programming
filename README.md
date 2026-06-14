@@ -8,10 +8,10 @@
 - Kaggle Public Score: 0.99836
 
 **檔案說明**
-1. 程式碼:
+1. 程式碼
 - final_exam.ipynb：包含影像分類任務與加分題。
 
-2. 模型:
+2. 模型
 - best_model_final.keras： 放置於雲端，連結為 https://drive.google.com/file/d/1ee6tNIqV8KpfWF13Dw-bxOR5OqQb90_x/view?usp=sharing 。
 
 3. 預測結果
