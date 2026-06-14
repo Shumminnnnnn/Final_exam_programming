@@ -12,11 +12,11 @@
 - final_exam.ipynb：包含影像分類任務與加分題。
 
 2. 模型:
-- best_model_final.keras： 放置於雲端，連結為 https://drive.google.com/file/d/1ee6tNIqV8KpfWF13Dw-bxOR5OqQb90_x/view?usp=sharing
+- best_model_final.keras： 放置於雲端，連結為 https://drive.google.com/file/d/1ee6tNIqV8KpfWF13Dw-bxOR5OqQb90_x/view?usp=sharing 。
 
 3. 預測結果
-- test_results.csv：Kaggle提交用預測結果
-- test_results_bonus.csv：加分題預測結果（含AQI、PM2.5、PM10、O3、CO、SO2、NO2）
+- test_results.csv：Kaggle提交用預測結果。
+- test_results_bonus.csv：加分題預測結果（含AQI、PM2.5、PM10、O3、CO、SO2、NO2）。
 
 4. 期末程式報告
 - 期末考程式報告.docx。
