@@ -16,7 +16,6 @@
 
 3. 預測結果
 - test_results.csv：Kaggle提交用預測結果。
-- test_results_bonus.csv：加分題預測結果（含AQI、PM2.5、PM10、O3、CO、SO2、NO2）。
 
 4. 期末程式報告
 - 期末考程式報告.docx。
